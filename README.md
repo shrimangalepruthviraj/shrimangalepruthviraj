@@ -2,7 +2,9 @@
 
 # 👋 Hey, I'm Pruthviraj Shrimangale
 
-### 🚀 Founder & Lead System Architect | Devlent Technologies
+### 🚀 Founder & Lead System Architect | Software Developer
+
+### Devlent Technologies
 
 **Building Scalable Software. Engineering Digital Solutions. Empowering Businesses.**
 
@@ -14,11 +16,9 @@
 <img src="https://img.shields.io/badge/SPECIALIZATION-Java_Full_Stack-orange?style=for-the-badge&logo=openjdk&logoColor=white"/>
 </p>
 
-<p>
 <a href="https://devlent-technologies.in">
 <img src="https://img.shields.io/badge/🌐_EXPLORE_DEVLENT_TECHNOLOGIES-Visit_Official_Website-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
-</p>
 
 </div>
 
@@ -26,14 +26,14 @@
 
 ## 👨‍💻 About Me
 
-I'm **Pruthviraj Shrimangale**, Founder & Lead System Architect at **Devlent Technologies**, passionate about building scalable enterprise applications, intelligent business systems, and modern digital experiences.
+I'm **Pruthviraj Shrimangale**, Founder, Lead System Architect & Software Developer at **Devlent Technologies**, passionate about building scalable enterprise applications, intelligent business systems, and modern digital experiences.
 
 I focus on transforming complex business requirements into reliable, efficient, and scalable software solutions.
 
 ```yaml
 Name: Pruthviraj Shrimangale
 
-Professional_Role:
+Professional_Roles:
   - Founder
   - Lead System Architect
   - Software Developer
@@ -70,9 +70,9 @@ Experience_Highlights:
 
 ### 🏢 Devlent Technologies
 
-**Founder & Lead System Architect**
+**Founder | Lead System Architect | Software Developer**
 
-Leading the architecture, planning, and development of custom software, enterprise applications, mobile solutions, and business automation platforms.
+Leading the architecture, planning, development, and delivery of custom software, enterprise applications, mobile solutions, and business automation platforms.
 
 ### Selected Projects & Solutions
 
@@ -86,6 +86,7 @@ Leading the architecture, planning, and development of custom software, enterpri
 ### Engineering Responsibilities
 
 * Software Architecture & System Planning
+* Full Stack Software Development
 * Backend Development & API Engineering
 * Database Architecture & Optimization
 * Frontend Development & UI Engineering
@@ -173,7 +174,7 @@ Leading the architecture, planning, and development of custom software, enterpri
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shrimangalepruthviraj&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF"/>
 </p>
 
-### GitHub Profile
+### Explore My GitHub
 
 <p align="center">
 <a href="https://github.com/shrimangalepruthviraj?tab=repositories">
@@ -191,7 +192,7 @@ Leading the architecture, planning, and development of custom software, enterpri
 * 🧩 Designing reliable backend architectures.
 * 🌐 Creating modern and responsive digital experiences.
 * 🗄️ Improving database architecture and performance.
-* 📈 Exploring innovative approaches to software engineering.
+* 📈 Exploring innovative software engineering practices.
 * 💡 Building technology-driven business solutions.
 
 ### My Engineering Journey
@@ -256,13 +257,13 @@ I'm always interested in connecting with entrepreneurs, developers, business own
 
 <img src="https://img.shields.io/badge/THINK-Architectural_Mindset-6C63FF?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/ARCHITECT-Engineering_Excellence-0078D4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/BUILD-Real_World_Solutions-2E8B57?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DEVELOP-Software_Excellence-2E8B57?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/SCALE-Business_Impact-ED8B00?style=for-the-badge"/>
 
 <br/><br/>
 
 <a href="https://devlent-technologies.in">
-<img src="https://img.shields.io/badge/🚀_VISIT_DEVLENT_TECHNOLOGIES-OPEN_WEBSITE-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/🚀_VISIT_DEVLENT_TECHNOLOGIES-OPEN_OFFICIAL_WEBSITE-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
 <br/><br/>
