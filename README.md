@@ -16,13 +16,13 @@
 
 ## 👨‍💻 About Me
 
-I'm **Pruthviraj Shrimangale**, Founder & Lead System Architect at **Devlent Technologies**, passionate about building scalable enterprise applications, intelligent business systems, and modern digital experiences.
+I'm **Pruthviraj Shrimangale**, Founder & Lead System Architect (Devloper) at **Devlent Technologies**, passionate about building scalable enterprise applications, intelligent business systems, and modern digital experiences.
 
 My focus is on transforming complex business requirements into reliable, efficient, and scalable software solutions.
 
 ```yaml
 Name: Pruthviraj Shrimangale
-Role: Founder & Lead System Architect
+Role: Founder & Lead System Architect (Devloper)
 Company: Devlent Technologies
 
 Education:
