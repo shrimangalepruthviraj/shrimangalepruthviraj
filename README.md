@@ -54,7 +54,7 @@ Experience_Highlights:
 
 ### 🏢 Devlent Technologies
 
-As Founder & Lead System Architect, I lead the development of custom software, enterprise applications, mobile solutions, and business automation platforms.
+As Founder & Lead System Architect (Devloper) , I lead the development of custom software, enterprise applications, mobile solutions, and business automation platforms.
 
 **Selected Projects & Solutions**
 
