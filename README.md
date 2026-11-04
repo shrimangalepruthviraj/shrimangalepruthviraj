@@ -1,28 +1,43 @@
+<div align="center">
+
 # 👋 Hey, I'm Pruthviraj Shrimangale
 
 ### 🚀 Founder & Lead System Architect | Devlent Technologies
 
 **Building Scalable Software. Engineering Digital Solutions. Empowering Businesses.**
 
-<p align="left">
-  <a href="https://devlent-technologies.in">
-    <img src="https://img.shields.io/badge/Founder-Devlent_Technologies-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Enterprise_Software-6C63FF?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Specialization-Java_Full_Stack-orange?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<p>
+<a href="https://devlent-technologies.in">
+<img src="https://img.shields.io/badge/FOUNDER-Devlent_Technologies-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<img src="https://img.shields.io/badge/FOCUS-Enterprise_Software-6C63FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SPECIALIZATION-Java_Full_Stack-orange?style=for-the-badge&logo=openjdk&logoColor=white"/>
 </p>
+
+<p>
+<a href="https://devlent-technologies.in">
+<img src="https://img.shields.io/badge/🌐_EXPLORE_DEVLENT_TECHNOLOGIES-Visit_Official_Website-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+</p>
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm **Pruthviraj Shrimangale**, Founder & Lead System Architect (Devloper) at **Devlent Technologies**, passionate about building scalable enterprise applications, intelligent business systems, and modern digital experiences.
+I'm **Pruthviraj Shrimangale**, Founder & Lead System Architect at **Devlent Technologies**, passionate about building scalable enterprise applications, intelligent business systems, and modern digital experiences.
 
-My focus is on transforming complex business requirements into reliable, efficient, and scalable software solutions.
+I focus on transforming complex business requirements into reliable, efficient, and scalable software solutions.
 
 ```yaml
 Name: Pruthviraj Shrimangale
-Role: Founder & Lead System Architect (Devloper)
+
+Professional_Role:
+  - Founder
+  - Lead System Architect
+  - Software Developer
+
 Company: Devlent Technologies
 
 Education:
@@ -38,6 +53,7 @@ Core_Focus:
   - Scalable System Architecture
   - Business Process Automation
   - Backend Engineering
+  - Database Architecture
 
 Experience_Highlights:
   - 20+ Production Systems Architected & Delivered
@@ -54,9 +70,11 @@ Experience_Highlights:
 
 ### 🏢 Devlent Technologies
 
-As Founder & Lead System Architect (Devloper) , I lead the development of custom software, enterprise applications, mobile solutions, and business automation platforms.
+**Founder & Lead System Architect**
 
-**Selected Projects & Solutions**
+Leading the architecture, planning, and development of custom software, enterprise applications, mobile solutions, and business automation platforms.
+
+### Selected Projects & Solutions
 
 | Project                       | Overview                                                         |
 | ----------------------------- | ---------------------------------------------------------------- |
@@ -65,7 +83,7 @@ As Founder & Lead System Architect (Devloper) , I lead the development of custom
 | 🏗️ Shandar Interior Platform | Project operations, vendor coordination and quality verification |
 | 📦 Inventory & POS Systems    | Retail, cafe and salon management solutions                      |
 
-**Engineering Responsibilities**
+### Engineering Responsibilities
 
 * Software Architecture & System Planning
 * Backend Development & API Engineering
@@ -73,6 +91,8 @@ As Founder & Lead System Architect (Devloper) , I lead the development of custom
 * Frontend Development & UI Engineering
 * Enterprise Workflow Automation
 * End-to-End Product Development
+* Application Deployment & Maintenance
+* Technical Problem Solving
 
 ---
 
@@ -95,6 +115,7 @@ As Founder & Lead System Architect (Devloper) , I lead the development of custom
 <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white"/>
 <img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/MVC_Architecture-7952B3?style=for-the-badge"/>
 </p>
 
 ### 🎨 Frontend & UI Engineering
@@ -114,7 +135,7 @@ As Founder & Lead System Architect (Devloper) , I lead the development of custom
 <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
 </p>
 
-### ☁️ DevOps, Cloud & Tools
+### ☁️ DevOps, Cloud & Development Tools
 
 <p align="left">
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
@@ -137,67 +158,117 @@ As Founder & Lead System Architect (Devloper) , I lead the development of custom
 
 ---
 
-## 📊 GitHub Statistics
+# 📊 GitHub Statistics
 
 ### GitHub Overview
 
 <p align="center">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=shrimangalepruthviraj-commits&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shrimangalepruthviraj-commits&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=shrimangalepruthviraj&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shrimangalepruthviraj&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9"/>
 </p>
 
 ### Contribution Activity
 
 <p align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shrimangalepruthviraj-commits&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shrimangalepruthviraj&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF"/>
+</p>
+
+### GitHub Profile
+
+<p align="center">
+<a href="https://github.com/shrimangalepruthviraj?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 </p>
 
 ---
 
-## 🎯 Current Focus
+# 🎯 Current Focus
 
 * 🚀 Building scalable enterprise software solutions.
 * ⚙️ Engineering modern Java Full Stack applications.
 * 🏢 Developing business automation platforms.
 * 🧩 Designing reliable backend architectures.
 * 🌐 Creating modern and responsive digital experiences.
+* 🗄️ Improving database architecture and performance.
 * 📈 Exploring innovative approaches to software engineering.
+* 💡 Building technology-driven business solutions.
+
+### My Engineering Journey
+
+```text
+Java Development
+       ↓
+Spring Boot & Backend Engineering
+       ↓
+REST API Development
+       ↓
+Database Architecture
+       ↓
+Modern Frontend Engineering
+       ↓
+Enterprise Application Development
+       ↓
+Business Process Automation
+       ↓
+Scalable Software Solutions
+```
 
 ---
 
-## 🤝 Let's Connect
+# 🤝 Let's Connect
 
-I'm always open to connecting with entrepreneurs, developers, business owners, and technology enthusiasts.
+I'm always interested in connecting with entrepreneurs, developers, business owners, and technology enthusiasts.
 
-<p align="left">
+<div align="center">
+
 <a href="https://devlent-technologies.in">
-<img src="https://img.shields.io/badge/Website-Devlent_Technologies-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/DEVLENT_TECHNOLOGIES-Official_Website-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
+
+<br/><br/>
+
 <a href="https://www.linkedin.com/in/pruthviraj-s-84936b23a/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
 <a href="mailto:devlenttechnologies@gmail.com">
 <img src="https://img.shields.io/badge/Business_Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-</p>
+
+<br/><br/>
 
 📍 Pune, Maharashtra, India
 
+</div>
+
 ---
 
-## 💼 Building With Purpose
+# 💼 Building With Purpose
 
-### Devlent Technologies
+<div align="center">
 
-**Engineering Scalable Solutions. Empowering Businesses. Building the Future.**
+## Devlent Technologies
 
-<p align="center">
-  <img src="https://img.shields.io/badge/THINK-Architectural_Mindset-6C63FF?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/ARCHITECT-Engineering_Excellence-0078D4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/BUILD-Real_World_Solutions-2E8B57?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/SCALE-Business_Impact-ED8B00?style=for-the-badge"/>
-</p>
+### Engineering Scalable Solutions. Empowering Businesses. Building the Future.
 
-<p align="center">
-  <b>Thanks for visiting my profile! Let's build something meaningful. 🚀</b>
-</p>
+<br/>
+
+<img src="https://img.shields.io/badge/THINK-Architectural_Mindset-6C63FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ARCHITECT-Engineering_Excellence-0078D4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BUILD-Real_World_Solutions-2E8B57?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SCALE-Business_Impact-ED8B00?style=for-the-badge"/>
+
+<br/><br/>
+
+<a href="https://devlent-technologies.in">
+<img src="https://img.shields.io/badge/🚀_VISIT_DEVLENT_TECHNOLOGIES-OPEN_WEBSITE-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**Thanks for visiting my profile!**
+
+*Let's build something meaningful together. 🚀*
+
+</div>
