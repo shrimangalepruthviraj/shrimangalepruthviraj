@@ -159,31 +159,6 @@ Leading the architecture, planning, development, and delivery of custom software
 
 ---
 
-# 📊 GitHub Statistics
-
-### GitHub Overview
-
-<p align="center">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=shrimangalepruthviraj&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shrimangalepruthviraj&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9"/>
-</p>
-
-### Contribution Activity
-
-<p align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shrimangalepruthviraj&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF"/>
-</p>
-
-### Explore My GitHub
-
-<p align="center">
-<a href="https://github.com/shrimangalepruthviraj?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-
----
-
 # 🎯 Current Focus
 
 * 🚀 Building scalable enterprise software solutions.
