@@ -2,7 +2,7 @@
 
 # 👋 Hey, I'm Pruthviraj Shrimangale
 
-### 🚀 Founder & Lead System Architect | Software Developer
+### 🚀 Lead System Architect | Software Developer
 
 ### Devlent Technologies
 
@@ -70,7 +70,7 @@ Experience_Highlights:
 
 ### 🏢 Devlent Technologies
 
-**Founder | Lead System Architect | Software Developer**
+** Lead System Architect | Software Developer**
 
 Leading the architecture, planning, development, and delivery of custom software, enterprise applications, mobile solutions, and business automation platforms.
 
