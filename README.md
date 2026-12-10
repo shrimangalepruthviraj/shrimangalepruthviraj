@@ -9,9 +9,7 @@
 **Building Scalable Software. Engineering Digital Solutions. Empowering Businesses.**
 
 <p>
-<a href="https://devlent-technologies.in">
-<img src="https://img.shields.io/badge/FOUNDER-Devlent_Technologies-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
+
 <img src="https://img.shields.io/badge/FOCUS-Enterprise_Software-6C63FF?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/SPECIALIZATION-Java_Full_Stack-orange?style=for-the-badge&logo=openjdk&logoColor=white"/>
 </p>
@@ -26,7 +24,7 @@
 
 ## 👨‍💻 About Me
 
-I'm **Pruthviraj Shrimangale**, Founder, Lead System Architect & Software Developer at **Devlent Technologies**, passionate about building scalable enterprise applications, intelligent business systems, and modern digital experiences.
+I'm **Pruthviraj Shrimangale**, Lead System Architect & Software Developer at **Devlent Technologies**, passionate about building scalable enterprise applications, intelligent business systems, and modern digital experiences.
 
 I focus on transforming complex business requirements into reliable, efficient, and scalable software solutions.
 
@@ -34,7 +32,6 @@ I focus on transforming complex business requirements into reliable, efficient, 
 Name: Pruthviraj Shrimangale
 
 Professional_Roles:
-  - Founder
   - Lead System Architect
   - Software Developer
 
